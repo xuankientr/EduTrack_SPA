@@ -1,16 +1,4 @@
-const Model = {
-  user: null,
-  courses: [],
 
-  setUser(token) {
-    this.user = JSON.parse(atob(token));
-  },
-
-  loadCourses(cat) {
-    this.courses = API.getCourses(cat);
-    return this.courses;
-  },
-};
 
 const Controller = {
   init() {
@@ -41,3 +29,4 @@ const Controller = {
     View.renderAnalytics(Stream.getStats());
   },
 };
+
